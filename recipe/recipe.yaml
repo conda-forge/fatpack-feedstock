@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fatpack
-  version: "0.8.3"
+  version: "1.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fatpack-${{ version }}.tar.gz
-  sha256: 37f607c0490d0c52ebf4288acd61317826ba603d3467adc15514dc8867ac9437
+  sha256: fdaa533bbb8942b1e4a00cb60ff52c80e27fd9352197ac217f0b02dc250b12ed
 
 build:
   number: 0
